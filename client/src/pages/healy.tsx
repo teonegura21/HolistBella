@@ -54,12 +54,12 @@ export default function Healy() {
               <div className="bg-white rounded-xl p-6 shadow-lg border-2 border-yellow-300">
                 <p className="text-lg font-semibold text-gray-900 mb-3">Link oficial pentru achiziționare:</p>
                 <a 
-                  href="https://eu.healy.shop/?partnername=5050-1126-9807" 
+                  href="https://eu.healy.shop/?partnername=4019-8404-7816" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-black font-bold text-xl hover:text-gray-700 underline break-all"
                 >
-                  https://eu.healy.shop/?partnername=5050-1126-9807
+                  https://eu.healy.shop/?partnername=4019-8404-7816
                 </a>
               </div>
               <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm text-gray-600">
@@ -305,12 +305,12 @@ export default function Healy() {
                 
                 <div className="bg-white rounded-xl p-4 mb-6">
                   <a 
-                    href="https://eu.healy.shop/?partnername=5050-1126-9807" 
+                    href="https://eu.healy.shop/?partnername=4019-8404-7816" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="text-black font-bold text-lg hover:text-gray-700 underline break-all"
                   >
-                    https://eu.healy.shop/?partnername=5050-1126-9807
+                    https://eu.healy.shop/?partnername=4019-8404-7816
                   </a>
                 </div>
                 
